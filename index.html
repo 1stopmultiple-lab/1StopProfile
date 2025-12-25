@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1STOP MULTIPLE SOLUTIONS | Profile 2025</title>
+    <style>
+        :root {
+            --brand-orange: #ff9800; 
+            --dark-orange: #e65100;
+            --light-orange-bg: #fff8f0;
+            --text-main: #333;
+            --accent-border: #ffd180;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero-merged {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(232, 121, 2, 0.85)), url('background.png');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo-img {
+            max-width: 300px;
+            height: auto;
+            filter: drop-shadow(0px 2px 4px rgba(0,0,0,0.2));
+            margin-bottom: 15px;
+        }
+
+        .hero-merged h1 { 
+            margin: 5px 0; 
+            font-size: 2.8em; 
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+        }
+        
+        .hero-merged p { 
+            font-size: 1.3em; 
+            font-style: italic; 
+            margin-top: 5px;
+            opacity: 0.9;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .section { padding: 40px 0; }
+        
+        .section-title {
+            color: var(--dark-orange);
+            border-left: 5px solid var(--brand-orange);
+            padding-left: 15px;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            font-size: 1.5em;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--light-orange-bg);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            border-top: 3px solid var(--brand-orange);
+            transition: 0.3s;
+        }
+        
+        .card:hover { border-top: 3px solid var(--dark-orange); }
+
+        ul { 
+            padding-left: 20px; 
+            list-style: none;
+        }
+
+        ul li { 
+            margin-bottom: 10px; 
+            position: relative;
+        }
+
+        ul li::before {
+            content: "•";
+            color: var(--brand-orange);
+            font-weight: bold;
+            display: inline-block; 
+            width: 1em;
+            margin-left: -1em;
+            font-size: 1.2em;
+        }
+
+        .product-list {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0;
+        }
+
+        .product-list li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 5px;
+            font-size: 0.95em;
+        }
+
+        .product-list li::before {
+            content: "•";
+            color: var(--dark-orange);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .card h3, .card h4 {
+            margin-bottom: 10px;
+            color: var(--dark-orange);
+        }
+
+        .card h4 {
+            border-bottom: 1px solid var(--accent-border);
+            padding-bottom: 5px;
+            margin-top: 15px;
+        }
+
+        .client-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .client-tag {
+            background: #fff3e0;
+            padding: 8px 18px;
+            border-radius: 4px;
+            font-size: 0.9em;
+            font-weight: 500;
+            border: 1px solid var(--accent-border);
+            color: var(--dark-orange);
+        }
+        
+        .contact-footer {
+            background: #361801;
+            color: #ececec;
+            padding: 50px 0;
+            margin-top: 40px;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .contact-footer h3 { color:#f77102; margin-bottom: 15px; }
+        
+        .email-link { color:#f77102; text-decoration: none; font-weight: bold; }
+        .email-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+<header class="hero-merged">
+    <div class="container">
+        <img src="1Stop.jpeg" alt="1STOP Logo" class="logo-img">
+        <h1>1STOP MULTIPLE SOLUTIONS</h1>
+        <p>Reach your goal with Us.</p>
+    </div>
+</header>
+
+<section class="container section">
+    <h2 class="section-title">Company Introduction</h2>
+    <p>1STOP is a newly established company formed by an organization whose members have over a number of years of experience and expertise. We strive to be the best in our field through cost-efficient selling products and professional services.</p>
+    
+    <div class="grid">
+        <div class="card">
+            <h3>Our Commitment to Excellence</h3>
+            <ul>
+                <li>Friendly Customer care</li>
+                <li>Deliver professional services</li>
+                <li>Good quality products</li>
+                <li>Cost effective systems</li>
+                <li>Keep customers updated with specials and new item ranges</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Primary Products</h3>
+            <h4>Packing Materials</h4>
+            <ul class="product-list">
+                <li>Stretch Film</li>
+                <li>Angle Boards / Edge Protectors</li>
+                <li>PE Bags / Covers</li>
+                <li>Bubble Rolls / Pouches</li>
+                <li>VCI Sheets / Covers</li>
+                <li>Foam Rolls / Cut Sheets / Bars</li>
+                <li>PP Corrugated Sheets</li>
+                <li>Corrugated 2 Ply Rolls</li>
+                <li>Brown Paper Tubes / Core</li>
+            </ul>
+            <h4>Chemical Supplies</h4>
+            <ul class="product-list">
+                <li>Caustic Soda Flakes</li>
+                <li>Boric Acid</li>
+                <li>Borax</li>
+                <li>Silica Gel</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="container section">
+    <h2 class="section-title">Specialized Business Solutions</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Corporate & Safety</h3>
+            <ul>
+                <li>Customized Corporate Uniforms & T-Shirts (Printed/Embroidered)</li>
+                <li>Safety Materials: Shoes, Goggles, Gloves, Helmets</li>
+                <li>House Keeping & Stationery supplies</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Professional Printing</h3>
+            <ul>
+                <li>Business/Visiting Cards and Letter Pads</li>
+                <li>Office Envelopes & Pamphlets</li>
+                <li>Calendars, Banner and Standee Printing</li>
+                <li>Barcode & QR Code stickerings</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="container section">
+    <h2 class="section-title">Our Major Clients</h2>
+    <div class="client-list">
+        <span class="client-tag">Raksha Cartons</span>
+        <span class="client-tag">Andal Packaging</span>
+        <span class="client-tag">Bharath FIH</span>
+        <span class="client-tag">Reliance Packaging</span>
+        <span class="client-tag">Millenium Packaging</span>
+        <span class="client-tag">Edelweiss Stock Broking</span>
+        <span class="client-tag">Symrise Private Ltd</span>
+        <span class="client-tag">Vikram Solar</span>
+        <span class="client-tag">Vive Tech</span>
+        <span class="client-tag">Packlabs</span>
+        <span class="client-tag">Zebro Office Mate</span>
+        <span class="client-tag">SS Packaging</span>
+        <span class="client-tag">Kaagaz Packaging</span>
+    </div>
+</section>
+
+<footer class="contact-footer">
+    <div class="container">
+        <div class="contact-grid">
+            <div>
+                <h3>REGISTERED OFFICE</h3>
+                <p>No. 32, Periyamaniyakara Street, Saroja Flats, <br>
+                Chengalpattu - 603001.<br>
+                Landline: 044-47830946</p>
+                <p><strong>Corporate Inquiry:</strong> <br>
+                <a href="mailto:1stopmultiple@gmail.com" class="email-link">1stopmultiple@gmail.com</a></p>
+            </div>
+            <div>
+                <h3>CONTACT US</h3>
+                <p><strong>Mr. SURESH B.Com</strong> (Marketing & Sales)<br>
+                Hand Phone: 9840635758</p>
+                
+                <p style="margin-top: 20px;"><strong>Mrs. VIJAYA BBA, MBA</strong> (Admin)<br>
+                Hand Phone: 9597238488</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
